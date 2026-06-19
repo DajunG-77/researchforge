@@ -1,0 +1,46 @@
+{
+  "papers": [
+    {
+      "paper_id": "P001",
+      "title": "Survey of MLLM visual grounding evaluation",
+      "source_ids": {"doi": "unknown"},
+      "authors": ["unknown"],
+      "year": null,
+      "venue": "TODO",
+      "abstract": "TODO verified abstract.",
+      "references": [],
+      "citations": ["P002"],
+      "methods": ["MLLM evaluation", "visual grounding assessment"],
+      "datasets": [],
+      "baselines": ["direct prompting"],
+      "metrics": ["grounding accuracy", "hallucination rate"],
+      "limitations": ["Metadata and source verification are incomplete."],
+      "code_links": [],
+      "source_provenance": [{"source_name": "manual", "retrieved_at": "TODO", "query": "seed example", "api_endpoint_or_url": "manual", "raw_record_path": ""}],
+      "verification_status": {"metadata_verified": false, "doi_verified": false, "title_author_year_consistent": null, "open_access_checked": false, "notes": "Example placeholder."}
+    },
+    {
+      "paper_id": "P002",
+      "title": "Verifier-guided evaluation for multimodal language models",
+      "source_ids": {"doi": "unknown"},
+      "authors": ["unknown"],
+      "year": null,
+      "venue": "TODO",
+      "abstract": "TODO verified abstract.",
+      "references": ["P001"],
+      "citations": [],
+      "methods": ["verifier-guided MLLM evaluation"],
+      "datasets": ["visual grounding benchmark"],
+      "baselines": ["chain-of-thought prompting", "retrieval-augmented visual context"],
+      "metrics": ["answer exact match", "evidence region F1", "latency"],
+      "limitations": ["No verified code link is registered."],
+      "code_links": [],
+      "source_provenance": [{"source_name": "manual", "retrieved_at": "TODO", "query": "seed example", "api_endpoint_or_url": "manual", "raw_record_path": ""}],
+      "verification_status": {"metadata_verified": false, "doi_verified": false, "title_author_year_consistent": null, "open_access_checked": false, "notes": "Example placeholder."}
+    }
+  ],
+  "citation_edges": [
+    {"from": "P002", "to": "P001", "relation": "reference"},
+    {"from": "P002", "to": "P001", "relation": "citation"}
+  ]
+}

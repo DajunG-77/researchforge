@@ -1,0 +1,1 @@
+"""Schema-backed model aliases."""

@@ -1,0 +1,43 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "ResearchForge State",
+  "type": "object",
+  "required": [
+    "current_stage",
+    "completed_stages",
+    "pending_actions",
+    "blocked_items",
+    "last_updated",
+    "integrity_status"
+  ],
+  "properties": {
+    "current_stage": {
+      "type": "string"
+    },
+    "completed_stages": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "pending_actions": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "blocked_items": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "last_updated": {
+      "type": "string"
+    },
+    "integrity_status": {
+      "type": "string"
+    }
+  },
+  "additionalProperties": true
+}

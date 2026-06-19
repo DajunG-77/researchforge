@@ -1,0 +1,33 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Figure",
+  "type": "object",
+  "required": [
+    "figure_id",
+    "run_id",
+    "path",
+    "caption",
+    "source_metrics"
+  ],
+  "properties": {
+    "figure_id": {
+      "type": "string"
+    },
+    "run_id": {
+      "type": "string"
+    },
+    "path": {
+      "type": "string"
+    },
+    "caption": {
+      "type": "string"
+    },
+    "source_metrics": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    }
+  },
+  "additionalProperties": true
+}

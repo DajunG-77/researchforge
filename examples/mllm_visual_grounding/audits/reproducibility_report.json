@@ -1,0 +1,28 @@
+{
+  "audit_id": "A-REPRO-001",
+  "project_id": "RF-MLLM-VISUAL-GROUNDING-001",
+  "run_id": "all",
+  "checks": [
+    {
+      "item": "project.yaml",
+      "ok": true
+    },
+    {
+      "item": "state.json",
+      "ok": true
+    },
+    {
+      "item": "protocols",
+      "ok": true,
+      "count": 1
+    },
+    {
+      "item": "RUN001:pending",
+      "ok": true
+    }
+  ],
+  "missing_items": [],
+  "reproducibility_status": "pass",
+  "recommendations": [],
+  "audited_at": "2026-06-16T06:45:47Z"
+}

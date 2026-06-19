@@ -1,0 +1,1 @@
+{"$schema":"https://json-schema.org/draft/2020-12/schema","title":"BenchmarkHunt","type":"object","required":["topic","baselines","datasets"],"properties":{"topic":{"type":"string"},"baselines":{"type":"array","items":{"type":"object"}},"datasets":{"type":"array","items":{"type":"object"}},"metrics":{"type":"array","items":{"type":"string"}}},"additionalProperties":true}

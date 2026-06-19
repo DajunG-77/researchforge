@@ -1,0 +1,26 @@
+{
+  "current_stage": "14_reproducibility_audit",
+  "completed_stages": [
+    "00_intake",
+    "01_question_compiler",
+    "02_literature_evidence_graph",
+    "03_gap_map",
+    "04_hypothesis_forge",
+    "05_experiment_protocol",
+    "07_run_registry",
+    "09_claim_compiler",
+    "10_claim_auditor",
+    "11_manuscript_compiler",
+    "12_reviewer_council",
+    "13_revision_matrix"
+  ],
+  "pending_actions": [
+    "Run E001 with real grounding metrics before making experimental performance claims."
+  ],
+  "blocked_items": [
+    "C002 pending metrics",
+    "C003 unsupported overclaim"
+  ],
+  "last_updated": "2026-06-16T00:00:00Z",
+  "integrity_status": "example_with_pending_results"
+}

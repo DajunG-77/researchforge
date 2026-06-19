@@ -1,0 +1,7 @@
+hypothesis_id: H001
+text: Verifier-guided MLLM grounding reduces hallucination rate while preserving answer accuracy compared with direct prompting and chain-of-thought prompting.
+motivation: Linked gaps identify visual grounding, hallucination-specific evaluation, and baseline coverage as testable opportunities.
+linked_gaps: [G001, G002, G003]
+required_experiments: [E001]
+falsification_criteria: The verifier-guided condition does not reduce hallucination rate or degrades answer exact match relative to registered prompting baselines under the registered metrics.
+status: proposed

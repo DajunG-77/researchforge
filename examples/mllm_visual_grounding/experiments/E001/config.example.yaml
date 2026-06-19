@@ -1,0 +1,6 @@
+seed: 1234
+dataset: TODO registered visual grounding benchmark
+model_id: TODO local_or_public_model_identifier
+prompt_template: TODO prompt file path
+verifier_enabled: true
+max_examples: TODO

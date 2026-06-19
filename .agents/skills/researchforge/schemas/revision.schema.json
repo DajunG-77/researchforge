@@ -1,0 +1,52 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Revision",
+  "type": "object",
+  "required": [
+    "revision_id",
+    "issue_id",
+    "source_review",
+    "severity",
+    "affected_claims",
+    "action",
+    "status",
+    "evidence_after_revision"
+  ],
+  "properties": {
+    "revision_id": {
+      "type": "string"
+    },
+    "issue_id": {
+      "type": "string"
+    },
+    "source_review": {
+      "type": "string"
+    },
+    "severity": {
+      "type": "string"
+    },
+    "affected_claims": {
+      "oneOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      ]
+    },
+    "action": {
+      "type": "string"
+    },
+    "status": {
+      "type": "string"
+    },
+    "evidence_after_revision": {
+      "type": "string"
+    }
+  },
+  "additionalProperties": true
+}

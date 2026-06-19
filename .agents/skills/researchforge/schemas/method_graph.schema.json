@@ -1,0 +1,1 @@
+{"$schema":"https://json-schema.org/draft/2020-12/schema","title":"MethodGraph","type":"object","required":["clusters"],"properties":{"clusters":{"type":"array","items":{"type":"object"}}},"additionalProperties":true}

@@ -1,0 +1,68 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Review",
+  "type": "object",
+  "required": [
+    "review_id",
+    "reviewer_type",
+    "decision",
+    "summary",
+    "major_issues",
+    "minor_issues",
+    "affected_claims",
+    "affected_experiments",
+    "affected_figures",
+    "required_actions"
+  ],
+  "properties": {
+    "review_id": {
+      "type": "string"
+    },
+    "reviewer_type": {
+      "type": "string"
+    },
+    "decision": {
+      "type": "string"
+    },
+    "summary": {
+      "type": "string"
+    },
+    "major_issues": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "minor_issues": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "affected_claims": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "affected_experiments": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "affected_figures": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "required_actions": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    }
+  },
+  "additionalProperties": true
+}

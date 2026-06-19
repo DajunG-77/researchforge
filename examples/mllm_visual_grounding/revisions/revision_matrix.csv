@@ -1,0 +1,3 @@
+revision_id,issue_id,source_review,severity,affected_claims,action,status,evidence_after_revision
+REV001,ISS001,reviewer_report.md,major,C002,Run E001 and register grounding metrics before claiming improvement,open,pending
+REV002,ISS002,reviewer_report.md,major,C003,Remove state-of-the-art language or provide verified benchmark evidence,open,pending

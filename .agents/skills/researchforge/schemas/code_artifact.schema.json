@@ -1,0 +1,1 @@
+{"$schema":"https://json-schema.org/draft/2020-12/schema","title":"CodeArtifact","type":"object","required":["source","name","url"],"properties":{"source":{"type":"string"},"name":{"type":"string"},"url":{"type":"string"},"description":{"type":"string"},"stars":{"type":"integer"},"source_provenance":{"type":"object"}},"additionalProperties":true}

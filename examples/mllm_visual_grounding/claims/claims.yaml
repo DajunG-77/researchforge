@@ -1,0 +1,42 @@
+claims:
+  - claim_id: C001
+    text: Prior MLLM evaluation literature motivates measuring visual grounding and hallucination separately.
+    claim_type: literature
+    support_status: literature_supported
+    support:
+      paper_id: P001
+      evidence_id: EV001
+    allowed_in_manuscript: true
+    allowed_sections: [introduction, related_work]
+    risk_level: medium
+    notes: Citation metadata remains TODO before submission.
+  - claim_id: C002
+    text: A verifier-guided MLLM grounding pipeline reduces hallucination rate compared with direct prompting baselines.
+    claim_type: experimental
+    support_status: unsupported
+    support:
+      experiment_id: E001
+    allowed_in_manuscript: false
+    allowed_sections: []
+    risk_level: high
+    notes: Pending experimental claim; no completed metrics exist.
+  - claim_id: C003
+    text: The method is state-of-the-art for MLLM visual grounding.
+    claim_type: experimental
+    support_status: unsupported
+    support: {}
+    allowed_in_manuscript: false
+    allowed_sections: []
+    risk_level: high
+    notes: Unsupported overclaim blocked from export.
+  - claim_id: C004
+    text: Reproducibility remains a limitation until real configs, logs, metrics, prompts, model versions, and figures are registered.
+    claim_type: limitation
+    support_status: weakly_supported
+    support:
+      evidence_id: EV004
+      paper_id: P001
+    allowed_in_manuscript: true
+    allowed_sections: [limitations]
+    risk_level: medium
+    notes: Weak limitation claim allowed only in limitations.

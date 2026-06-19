@@ -1,0 +1,1 @@
+{"$schema":"https://json-schema.org/draft/2020-12/schema","title":"SnowballTrace","type":"object","required":["seed_paper_id","depth","edges"],"properties":{"seed_paper_id":{"type":"string"},"depth":{"type":"integer"},"edges":{"type":"array","items":{"type":"object"}}},"additionalProperties":true}

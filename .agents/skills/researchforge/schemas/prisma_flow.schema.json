@@ -1,0 +1,1 @@
+{"$schema":"https://json-schema.org/draft/2020-12/schema","title":"PrismaFlow","type":"object","required":["identified","screened","included","excluded"],"properties":{"identified":{"type":"integer"},"screened":{"type":"integer"},"included":{"type":"integer"},"excluded":{"type":"integer"},"exclusion_reasons":{"type":"array","items":{"type":"object"}}},"additionalProperties":true}

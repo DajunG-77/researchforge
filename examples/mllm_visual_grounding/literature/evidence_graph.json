@@ -1,0 +1,107 @@
+{
+  "papers": [
+    {
+      "paper_id": "P001",
+      "title": "Survey of MLLM visual grounding evaluation",
+      "authors": "unknown",
+      "year": "unknown",
+      "venue": "TODO",
+      "url": "unknown",
+      "doi": "unknown",
+      "citation_key": "TODO"
+    },
+    {
+      "paper_id": "P002",
+      "title": "Verifier-guided evaluation for multimodal language models",
+      "authors": "unknown",
+      "year": "unknown",
+      "venue": "TODO",
+      "url": "unknown",
+      "doi": "unknown",
+      "citation_key": "TODO"
+    }
+  ],
+  "evidence_items": [
+    {
+      "evidence_id": "EV001",
+      "paper_id": "P001",
+      "evidence_type": "literature",
+      "text": "Prior MLLM evaluation work motivates measuring visual grounding separately from final answer correctness.",
+      "strength": "medium",
+      "supports": [
+        "motivation"
+      ],
+      "conflicts_with": [],
+      "limitations": [],
+      "notes": "Placeholder evidence; complete citation metadata before publication."
+    },
+    {
+      "evidence_id": "EV002",
+      "paper_id": "P002",
+      "evidence_type": "limitation",
+      "text": "Some MLLM benchmarks do not isolate whether answers are grounded in the referenced image regions.",
+      "strength": "medium",
+      "supports": [
+        "G001"
+      ],
+      "conflicts_with": [],
+      "limitations": [
+        "Needs verified source quote before manuscript use."
+      ],
+      "notes": "Motivates visual grounding gap."
+    },
+    {
+      "evidence_id": "EV003",
+      "paper_id": "P002",
+      "evidence_type": "limitation",
+      "text": "Aggregate accuracy can under-report hallucinated objects, attributes, or spatial relations.",
+      "strength": "weak",
+      "supports": [
+        "G002"
+      ],
+      "conflicts_with": [],
+      "limitations": [
+        "Needs paper-specific confirmation."
+      ],
+      "notes": "Used only as gap scaffolding."
+    },
+    {
+      "evidence_id": "EV004",
+      "paper_id": "P001",
+      "evidence_type": "limitation",
+      "text": "Reproducibility details for MLLM evaluation can be under-specified when prompts, model versions, dataset versions, or metrics are missing.",
+      "strength": "weak",
+      "supports": [
+        "G004"
+      ],
+      "conflicts_with": [],
+      "limitations": [
+        "General placeholder until source audit."
+      ],
+      "notes": "Supports reproducibility audit motivation."
+    }
+  ],
+  "orphan_evidence_items": [],
+  "links": [
+    {
+      "paper_id": "P001",
+      "evidence_id": "EV001",
+      "strength": "medium"
+    },
+    {
+      "paper_id": "P002",
+      "evidence_id": "EV002",
+      "strength": "medium"
+    },
+    {
+      "paper_id": "P002",
+      "evidence_id": "EV003",
+      "strength": "weak"
+    },
+    {
+      "paper_id": "P001",
+      "evidence_id": "EV004",
+      "strength": "weak"
+    }
+  ]
+}

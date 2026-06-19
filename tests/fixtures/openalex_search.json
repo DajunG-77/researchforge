@@ -1,0 +1,17 @@
+{
+  "results": [
+    {
+      "id": "https://openalex.org/W123",
+      "doi": "https://doi.org/10.1234/example",
+      "title": "OpenAlex Native Gate Work",
+      "publication_year": 2023,
+      "display_name": "OpenAlex Native Gate Work",
+      "authorships": [{"author": {"display_name": "Bob Scholar"}}],
+      "host_venue": {"display_name": "Journal of Examples"},
+      "concepts": [{"display_name": "Quantum computing"}],
+      "referenced_works": ["https://openalex.org/W122"],
+      "cited_by_count": 7,
+      "open_access": {"is_oa": true, "oa_url": "https://example.org/oa.pdf"}
+    }
+  ]
+}

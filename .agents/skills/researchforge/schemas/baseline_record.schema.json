@@ -1,0 +1,1 @@
+{"$schema":"https://json-schema.org/draft/2020-12/schema","title":"BaselineRecord","type":"object","required":["baseline","paper_id"],"properties":{"baseline":{"type":"string"},"paper_id":{"type":"string"},"topic":{"type":"string"},"notes":{"type":"string"}},"additionalProperties":true}

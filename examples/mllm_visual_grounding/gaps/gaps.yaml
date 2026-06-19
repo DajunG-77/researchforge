@@ -1,0 +1,25 @@
+gaps:
+  - gap_id: G001
+    gap_type: evaluation
+    description: Visual grounding is often conflated with answer correctness.
+    linked_evidence: [EV002]
+    severity: medium
+    opportunity: Measure grounding accuracy separately from answer accuracy.
+  - gap_id: G002
+    gap_type: benchmarking
+    description: Limited hallucination-specific evaluation for MLLM outputs.
+    linked_evidence: [EV003]
+    severity: medium
+    opportunity: Track hallucinated objects, attributes, and spatial relations.
+  - gap_id: G003
+    gap_type: benchmarking
+    description: Missing baseline and ablation coverage.
+    linked_evidence: []
+    severity: medium
+    opportunity: Compare direct prompting, reasoning prompts, retrieval-augmented prompts, and verifier ablations.
+  - gap_id: G004
+    gap_type: reproducibility
+    description: Weak reproducibility in MLLM visual grounding evaluation.
+    linked_evidence: [EV004]
+    severity: medium
+    opportunity: Gate claims on registered prompts, model identifiers, runs, and metrics.

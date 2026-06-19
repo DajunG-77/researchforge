@@ -1,0 +1,4 @@
+baseline,paper_id,topic,notes
+direct prompting,P001,MLLM visual grounding,example baseline extracted from paper record
+chain-of-thought prompting,P002,MLLM visual grounding,example baseline extracted from paper record
+retrieval-augmented visual context,P002,MLLM visual grounding,example baseline extracted from paper record

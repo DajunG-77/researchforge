@@ -1,0 +1,17 @@
+{
+  "data": [
+    {
+      "paperId": "S2-001",
+      "title": "Diffusion Native Gate Synthesis",
+      "authors": [{"name": "Alice Researcher"}],
+      "year": 2024,
+      "abstract": "A scholarly abstract.",
+      "tldr": {"text": "Short summary."},
+      "citationCount": 11,
+      "influentialCitationCount": 2,
+      "references": [{"paperId": "S2-REF"}],
+      "citations": [{"paperId": "S2-CITE"}],
+      "openAccessPdf": {"url": "https://example.org/open.pdf"}
+    }
+  ]
+}

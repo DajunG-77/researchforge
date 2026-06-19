@@ -1,0 +1,51 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Hypothesis",
+  "type": "object",
+  "required": [
+    "hypothesis_id",
+    "text",
+    "motivation",
+    "linked_gaps",
+    "required_experiments",
+    "falsification_criteria",
+    "status"
+  ],
+  "properties": {
+    "hypothesis_id": {
+      "type": "string"
+    },
+    "text": {
+      "type": "string"
+    },
+    "motivation": {
+      "type": "string"
+    },
+    "linked_gaps": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "required_experiments": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "falsification_criteria": {
+      "type": "string"
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "proposed",
+        "testing",
+        "supported",
+        "rejected",
+        "inconclusive"
+      ]
+    }
+  },
+  "additionalProperties": true
+}

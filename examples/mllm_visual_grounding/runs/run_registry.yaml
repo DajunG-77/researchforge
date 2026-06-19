@@ -1,0 +1,33 @@
+runs:
+  - run_id: RUN001
+    experiment_id: E001
+    status: pending
+    git_commit: unknown
+    command: python experiments/E001/run.py --config experiments/E001/config.example.yaml
+    config_file: experiments/E001/config.example.yaml
+    environment:
+      python_version: unknown
+      platform: unknown
+    started_at: ''
+    finished_at: ''
+    outputs: []
+    metrics_file: ''
+    logs: []
+    figures: []
+    notes: Pending real execution.
+  - run_id: RUN002
+    experiment_id: E001
+    status: invalid
+    git_commit: unknown
+    command: python experiments/E001/run.py --config missing.yaml
+    config_file: missing.yaml
+    environment:
+      python_version: unknown
+      platform: unknown
+    started_at: '2026-06-16T00:00:00Z'
+    finished_at: '2026-06-16T00:00:00Z'
+    outputs: []
+    metrics_file: ''
+    logs: []
+    figures: []
+    notes: Invalid sample run with missing metrics to test audit behavior.

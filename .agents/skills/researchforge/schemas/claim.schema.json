@@ -1,0 +1,72 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Claim",
+  "type": "object",
+  "required": [
+    "claim_id",
+    "text",
+    "claim_type",
+    "support_status",
+    "support",
+    "allowed_in_manuscript",
+    "allowed_sections",
+    "risk_level",
+    "notes"
+  ],
+  "properties": {
+    "claim_id": {
+      "type": "string"
+    },
+    "text": {
+      "type": "string"
+    },
+    "claim_type": {
+      "type": "string",
+      "enum": [
+        "literature",
+        "experimental",
+        "methodological",
+        "limitation",
+        "future_work"
+      ]
+    },
+    "support_status": {
+      "type": "string",
+      "enum": [
+        "literature_supported",
+        "experiment_supported",
+        "weakly_supported",
+        "unsupported"
+      ]
+    },
+    "support": {
+      "oneOf": [
+        {
+          "type": "object"
+        },
+        {
+          "type": "array",
+          "items": {
+            "type": "object"
+          }
+        }
+      ]
+    },
+    "allowed_in_manuscript": {
+      "type": "boolean"
+    },
+    "allowed_sections": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "risk_level": {
+      "type": "string"
+    },
+    "notes": {
+      "type": "string"
+    }
+  },
+  "additionalProperties": true
+}

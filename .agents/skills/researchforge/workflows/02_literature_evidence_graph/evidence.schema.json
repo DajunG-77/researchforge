@@ -1,0 +1,68 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Evidence",
+  "type": "object",
+  "required": [
+    "evidence_id",
+    "paper_id",
+    "evidence_type",
+    "text",
+    "strength",
+    "supports",
+    "conflicts_with",
+    "limitations",
+    "notes"
+  ],
+  "properties": {
+    "evidence_id": {
+      "type": "string"
+    },
+    "paper_id": {
+      "type": "string"
+    },
+    "evidence_type": {
+      "type": "string",
+      "enum": [
+        "literature",
+        "theory",
+        "empirical",
+        "benchmark",
+        "limitation",
+        "contradiction"
+      ]
+    },
+    "text": {
+      "type": "string"
+    },
+    "strength": {
+      "type": "string",
+      "enum": [
+        "strong",
+        "medium",
+        "weak"
+      ]
+    },
+    "supports": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "conflicts_with": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "limitations": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "notes": {
+      "type": "string"
+    }
+  },
+  "additionalProperties": true
+}

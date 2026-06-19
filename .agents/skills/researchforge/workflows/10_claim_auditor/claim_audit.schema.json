@@ -1,0 +1,45 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Claim Audit",
+  "type": "object",
+  "required": [
+    "audit_id",
+    "audited_at",
+    "total_claims",
+    "supported_claims",
+    "weakly_supported_claims",
+    "unsupported_claims",
+    "blocked_claims",
+    "report"
+  ],
+  "properties": {
+    "audit_id": {
+      "type": "string"
+    },
+    "audited_at": {
+      "type": "string"
+    },
+    "total_claims": {
+      "type": "integer"
+    },
+    "supported_claims": {
+      "type": "integer"
+    },
+    "weakly_supported_claims": {
+      "type": "integer"
+    },
+    "unsupported_claims": {
+      "type": "integer"
+    },
+    "blocked_claims": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "report": {
+      "type": "string"
+    }
+  },
+  "additionalProperties": true
+}

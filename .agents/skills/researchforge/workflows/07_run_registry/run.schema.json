@@ -1,0 +1,82 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Run",
+  "type": "object",
+  "required": [
+    "run_id",
+    "experiment_id",
+    "status",
+    "git_commit",
+    "command",
+    "config_file",
+    "environment",
+    "started_at",
+    "finished_at",
+    "outputs",
+    "metrics_file",
+    "logs",
+    "figures",
+    "notes"
+  ],
+  "properties": {
+    "run_id": {
+      "type": "string"
+    },
+    "experiment_id": {
+      "type": "string"
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "pending",
+        "running",
+        "completed",
+        "failed",
+        "invalid"
+      ]
+    },
+    "git_commit": {
+      "type": "string"
+    },
+    "command": {
+      "type": "string"
+    },
+    "config_file": {
+      "type": "string"
+    },
+    "environment": {
+      "type": "object"
+    },
+    "started_at": {
+      "type": "string"
+    },
+    "finished_at": {
+      "type": "string"
+    },
+    "outputs": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "metrics_file": {
+      "type": "string"
+    },
+    "logs": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "figures": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "notes": {
+      "type": "string"
+    }
+  },
+  "additionalProperties": true
+}

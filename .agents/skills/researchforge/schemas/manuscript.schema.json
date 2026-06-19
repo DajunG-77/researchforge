@@ -1,0 +1,29 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Manuscript",
+  "type": "object",
+  "required": [
+    "manuscript_id",
+    "sections",
+    "claim_traceability_table",
+    "blocked_claims"
+  ],
+  "properties": {
+    "manuscript_id": {
+      "type": "string"
+    },
+    "sections": {
+      "type": "object"
+    },
+    "claim_traceability_table": {
+      "type": "string"
+    },
+    "blocked_claims": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    }
+  },
+  "additionalProperties": true
+}

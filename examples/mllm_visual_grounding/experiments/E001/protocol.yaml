@@ -1,0 +1,36 @@
+experiment_id: E001
+hypothesis_id: H001
+title: Verifier-guided MLLM visual grounding comparison
+objective: Compare verifier-guided MLLM grounding against direct prompting and reasoning baselines without fabricating metrics.
+baselines:
+  - direct MLLM prompting
+  - chain-of-thought prompting
+  - retrieval-augmented visual context prompting
+  - verifier-guided grounding pipeline
+datasets:
+  - TODO registered visual grounding benchmark
+metrics:
+  - grounding accuracy
+  - hallucination rate
+  - answer exact match
+  - evidence region F1
+  - latency
+ablations:
+  - no verifier
+  - no retrieved visual context
+  - no chain-of-thought prompt
+expected_outputs:
+  - runs/E001/RUN001/metrics.csv
+  - runs/E001/RUN001/log.txt
+  - figures/E001/grounding_accuracy_by_baseline.png
+  - figures/E001/hallucination_rate_by_baseline.png
+acceptance_criteria:
+  - Metrics CSV exists before any completed run is claimed.
+  - Logs include command, configuration reference, prompt version, model identifier, and dataset split.
+  - Figures are generated from registered metrics.
+failure_modes:
+  - Missing metrics
+  - Missing config
+  - Missing prompt template
+  - Missing model identifier
+  - Baseline implementation unavailable

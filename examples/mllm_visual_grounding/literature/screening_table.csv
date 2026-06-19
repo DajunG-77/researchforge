@@ -1,0 +1,3 @@
+paper_id,title,year,source,relevance_score,novelty_relevance,method_relevance,experiment_relevance,baseline_relevance,include_decision,exclude_reason,notes
+P001,Survey of MLLM visual grounding evaluation,unknown,manual,3.0,1,1,1,0,include,,Placeholder metadata; verify before citation use
+P002,Verifier-guided evaluation for multimodal language models,unknown,manual,3.5,1,1,1,1,include,,Placeholder metadata; verify before citation use

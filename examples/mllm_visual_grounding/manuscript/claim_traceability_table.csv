@@ -1,0 +1,3 @@
+claim_id,support_status,support,allowed_sections
+C001,literature_supported,P001/EV001,introduction;related_work
+C004,weakly_supported,P001/EV004,limitations

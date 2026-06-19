@@ -1,0 +1,1 @@
+{"$schema":"https://json-schema.org/draft/2020-12/schema","title":"PaperGraph","type":"object","required":["papers","citation_edges"],"properties":{"papers":{"type":"array","items":{"type":"object"}},"citation_edges":{"type":"array","items":{"type":"object"}}},"additionalProperties":true}

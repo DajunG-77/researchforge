@@ -1,0 +1,15 @@
+{
+  "message": {
+    "items": [
+      {
+        "DOI": "10.1234/example",
+        "title": ["Crossref Native Gate Work"],
+        "author": [{"given": "Cara", "family": "Scientist"}],
+        "published-print": {"date-parts": [[2022]]},
+        "publisher": "Example Publisher",
+        "container-title": ["Example Proceedings"],
+        "URL": "https://doi.org/10.1234/example"
+      }
+    ]
+  }
+}

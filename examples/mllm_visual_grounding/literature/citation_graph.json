@@ -1,0 +1,6 @@
+{
+  "edges": [
+    {"from": "P002", "to": "P001", "relation": "reference"},
+    {"from": "P002", "to": "P001", "relation": "citation"}
+  ]
+}

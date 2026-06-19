@@ -1,0 +1,32 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Metric",
+  "type": "object",
+  "required": [
+    "metric_id",
+    "run_id",
+    "name",
+    "value",
+    "unit",
+    "source_file"
+  ],
+  "properties": {
+    "metric_id": {
+      "type": "string"
+    },
+    "run_id": {
+      "type": "string"
+    },
+    "name": {
+      "type": "string"
+    },
+    "value": {},
+    "unit": {
+      "type": "string"
+    },
+    "source_file": {
+      "type": "string"
+    }
+  },
+  "additionalProperties": true
+}

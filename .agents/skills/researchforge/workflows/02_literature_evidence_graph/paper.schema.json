@@ -1,0 +1,75 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Paper",
+  "type": "object",
+  "required": [
+    "paper_id",
+    "title",
+    "authors",
+    "year",
+    "venue",
+    "url",
+    "doi",
+    "citation_key",
+    "summary",
+    "methods",
+    "limitations",
+    "relevance_to_project"
+  ],
+  "properties": {
+    "paper_id": {
+      "type": "string"
+    },
+    "title": {
+      "type": "string"
+    },
+    "authors": {
+      "oneOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      ]
+    },
+    "year": {
+      "oneOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "integer"
+        }
+      ]
+    },
+    "venue": {
+      "type": "string"
+    },
+    "url": {
+      "type": "string"
+    },
+    "doi": {
+      "type": "string"
+    },
+    "citation_key": {
+      "type": "string"
+    },
+    "summary": {
+      "type": "string"
+    },
+    "methods": {
+      "type": "string"
+    },
+    "limitations": {
+      "type": "string"
+    },
+    "relevance_to_project": {
+      "type": "string"
+    }
+  },
+  "additionalProperties": true
+}

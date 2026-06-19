@@ -1,0 +1,1 @@
+{"$schema":"https://json-schema.org/draft/2020-12/schema","title":"DeepResearch","type":"object","required":["mode","query","sources"],"properties":{"mode":{"type":"string"},"query":{"type":"string"},"sources":{"type":"array","items":{"type":"string"}},"results_path":{"type":"string"}},"additionalProperties":true}

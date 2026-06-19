@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=69", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "researchforge"
+version = "0.1.0"
+description = "A Codex-native, local-first research operating system with claim traceability and reproducibility gates."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "ResearchForge Codex contributors" }]
+keywords = ["codex", "research", "reproducibility", "claims", "experiments"]
+dependencies = ["pyyaml>=6.0", "jsonschema>=4.18"]
+
+[project.optional-dependencies]
+rich = ["rich>=13"]
+test = ["pytest>=8,<9"]
+
+[project.scripts]
+researchforge = "researchforge.cli:main"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["researchforge*"]

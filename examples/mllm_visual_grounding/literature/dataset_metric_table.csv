@@ -1,0 +1,2 @@
+dataset,paper_id,topic,metrics,notes
+visual grounding benchmark,P002,MLLM visual grounding,grounding accuracy;hallucination rate;answer exact match;latency,example dataset placeholder; verify before experiment

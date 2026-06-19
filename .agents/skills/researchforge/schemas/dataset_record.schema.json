@@ -1,0 +1,1 @@
+{"$schema":"https://json-schema.org/draft/2020-12/schema","title":"DatasetRecord","type":"object","required":["dataset","paper_id"],"properties":{"dataset":{"type":"string"},"paper_id":{"type":"string"},"topic":{"type":"string"},"metrics":{"type":"string"},"notes":{"type":"string"}},"additionalProperties":true}
